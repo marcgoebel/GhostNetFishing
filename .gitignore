@@ -39,3 +39,7 @@ bin/
 
 # macOS
 .DS_Store
+
+# Office documents (Fallstudie wird separat abgegeben)
+*.docx
+~$*.docx
